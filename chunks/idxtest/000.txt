@@ -1,0 +1,7 @@
+Active	am o
+Active	dem
+Active	bc
+Active	die
+Active	sie
+Active	gf
+Inactive	zz

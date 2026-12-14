@@ -1,0 +1,42 @@
+name: search
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "folder under chunks/"
+        required: true
+      shards:
+        description: "JSON list of shard numbers, e.g. [0,1,2]"
+        required: true
+      gap:
+        description: "seconds between requests per worker"
+        default: "2"
+      minutes:
+        description: "search time budget per job (minutes)"
+        default: "55"
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(inputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          f=$(printf "chunks/%s/%03d.txt" "${{ inputs.batch }}" "${{ matrix.shard }}")
+          python -u search_prefixes.py "$f" "out-${{ matrix.shard }}.jsonl.gz" --gap "${{ inputs.gap }}" --minutes "${{ inputs.minutes }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ inputs.batch }}-${{ matrix.shard }}
+          path: out-${{ matrix.shard }}.jsonl.gz
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: warn
