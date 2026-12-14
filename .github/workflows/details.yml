@@ -1,0 +1,42 @@
+name: details
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "folder under chunks/"
+        required: true
+      shards:
+        description: "JSON list of shard numbers, e.g. [0,1,2]"
+        required: true
+      gap:
+        description: "seconds between requests per worker"
+        default: "2"
+      minutes:
+        description: "fetch time budget per worker"
+        default: "340"
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(inputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          f=$(printf "chunks/%s/%02d.txt" "${{ inputs.batch }}" "${{ matrix.shard }}")
+          python -u fetch_details.py "$f" "out-${{ matrix.shard }}.jsonl.gz" --gap "${{ inputs.gap }}" --minutes "${{ inputs.minutes }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ inputs.batch }}-${{ matrix.shard }}
+          path: out-${{ matrix.shard }}.jsonl.gz
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: warn
