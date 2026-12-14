@@ -1,0 +1,180 @@
+Active	hom2
+Active	i c5
+Active	ic 7
+Active	ir w
+Active	j dx
+Active	j pw
+Active	jb i
+Active	jj m
+Active	jr q
+Active	k mb
+Active	kana
+Active	ki a
+Active	l a 
+Active	la z
+Active	legy
+Active	loog
+Active	m ce
+Active	m n9
+Active	macc
+Active	mar1
+Active	me u
+Active	mikk
+Active	mo p
+Active	mr f
+Active	n o6
+Active	newx
+Active	o lz
+Active	oa o
+Active	ot i
+Active	ph 9
+Active	pr 4
+Active	purw
+Active	r ei
+Active	ra 3
+Active	re p
+Active	ri g
+Active	roc1
+Active	rusk
+Active	s l2
+Active	s tk
+Active	sam4
+Active	secl
+Active	sho1
+Active	skyj
+Active	sol2
+Active	sr 0
+Active	stp2
+Active	supj
+Active	t h 
+Active	t ue
+Active	teaw
+Active	thr3
+Active	tont
+Active	tri7
+Active	twim
+Active	uniz
+Active	va d
+Active	vilv
+Active	w ot
+Active	we 5
+Active	wilf
+Active	wr p
+Active	you 
+Active	zi a
+Active	a c n
+Active	a j 4
+Active	a llv
+Active	a nn7
+Active	a rce
+Active	a u l
+Active	ad vs
+Active	al ly
+Active	alp q
+Active	an tv
+Active	ap p1
+Active	ar rd
+Active	as pu
+Active	b ac4
+Active	b ea6
+Active	b et6
+Active	b lo8
+Active	b ra9
+Active	b ui9
+Active	ba r8
+Active	banda
+Active	be nb
+Active	bec c
+Active	bestf
+Active	birci
+Active	blo v
+Active	boo z
+Active	bra 0
+Active	bro 1
+Active	bui 1
+Active	c an2
+Active	c c 1
+Active	c he0
+Active	c itz
+Active	c m x
+Active	c u w
+Active	ca rr
+Active	cando
+Active	cat n
+Active	centk
+Active	charg
+Active	ci te
+Active	cl oc
+Active	clo h
+Active	creak
+Active	cur h
+Active	d ave
+Active	d i a
+Active	d o 6
+Active	d u 1
+Active	da vw
+Active	de es
+Active	den o
+Active	diamj
+Active	dou g
+Active	du lb
+Active	e c 7
+Active	e m 3
+Active	e s y
+Active	e xpt
+Active	eastm
+Active	eli f
+Active	emp 9
+Active	ex c2
+Active	f aix
+Active	f inq
+Active	f orj
+Active	f rob
+Active	fai 2
+Active	farmu
+Active	fir m
+Active	fo rd
+Active	fr a4
+Active	franv
+Active	fu ln
+Active	g e f
+Active	g ol7
+Active	g riy
+Active	gal q
+Active	genek
+Active	goldc
+Active	gr o3
+Active	gree 
+Active	h als
+Active	h eai
+Active	h il7
+Active	h opx
+Active	ha ln
+Active	hairc
+Active	happ4
+Active	he ru
+Active	her m
+Active	i n r
+Active	min y
+Active	a d a5
+Active	c hriw
+Active	m i c4
+Active	ro cht
+Active	a d va4
+Active	jo hn t
+Active	min nen
+Active	c reat j
+Active	s tu di0
+Active	li g h tx
+Active	tr i p lw
+Active	jo hn sons
+Active	m innea po6
+Active	tr ueno rthk
+Inactive	eu
+Inactive	kf
+Inactive	pz
+Inactive	vg
+Inactive	ecv
+Inactive	eley
+Inactive	exc eq
+Inactive	electr i8
