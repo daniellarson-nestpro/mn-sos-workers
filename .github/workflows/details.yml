@@ -12,12 +12,12 @@ on:
         description: "seconds between requests per worker"
         default: "2"
       minutes:
-        description: "fetch time budget per worker"
-        default: "340"
+        description: "fetch time budget per job (minutes)"
+        default: "55"
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 70
     strategy:
       fail-fast: false
       max-parallel: 20
@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - run: |
-          f=$(printf "chunks/%s/%02d.txt" "${{ inputs.batch }}" "${{ matrix.shard }}")
+          f=$(printf "chunks/%s/%03d.txt" "${{ inputs.batch }}" "${{ matrix.shard }}")
           python -u fetch_details.py "$f" "out-${{ matrix.shard }}.jsonl.gz" --gap "${{ inputs.gap }}" --minutes "${{ inputs.minutes }}"
       - uses: actions/upload-artifact@v4
         if: always()
