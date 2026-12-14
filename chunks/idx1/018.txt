@@ -1,0 +1,180 @@
+Active	hilv
+Active	hori
+Active	i m6
+Active	ic u
+Active	infj
+Active	j a8
+Active	j iv
+Active	j rh
+Active	jam4
+Active	je v
+Active	jm l
+Active	js b
+Active	k i 
+Active	k rm
+Active	kat9
+Active	ki y
+Active	kr p
+Active	l od
+Active	lar0
+Active	li p
+Active	lo c
+Active	lun 
+Active	m en
+Active	m o9
+Active	m yw
+Active	malj
+Active	may5
+Active	melv
+Active	mili
+Active	mn 8
+Active	morw
+Active	my n
+Active	na a
+Active	ni z
+Active	o an
+Active	o t9
+Active	om z
+Active	outq
+Active	pi f
+Active	pow3
+Active	pror
+Active	quif
+Active	r j1
+Active	radp
+Active	read
+Active	rh 0
+Active	rj p
+Active	rosc
+Active	s e0
+Active	s mn
+Active	s u9
+Active	saix
+Active	se k
+Active	sha7
+Active	sigv
+Active	sm k
+Active	son8
+Active	sprw
+Active	stik
+Active	sum7
+Active	sy w
+Active	t mi
+Active	ta 5
+Active	tecu
+Active	thoh
+Active	tom6
+Active	tr u
+Active	tu i
+Active	u p5
+Active	ur v
+Active	vali
+Active	vis6
+Active	w iu
+Active	wath
+Active	whi5
+Active	wolu
+Active	y oh
+Active	z e6
+Active	1 0 x
+Active	a d o
+Active	a j e
+Active	a ll2
+Active	a ndr
+Active	a ppe
+Active	a sh2
+Active	aa nr
+Active	al bf
+Active	ale 3
+Active	ama d
+Active	ande0
+Active	ap pq
+Active	ar re
+Active	as p3
+Active	autot
+Active	b asg
+Active	b er3
+Active	b irr
+Active	b oof
+Active	b ro2
+Active	b usq
+Active	bac d
+Active	bas 3
+Active	be rq
+Active	bel f
+Active	bet 5
+Active	bircu
+Active	blo i
+Active	boo 6
+Active	br ou
+Active	bridj
+Active	bu r7
+Active	bus x
+Active	c ask
+Active	c en9
+Active	c hrx
+Active	c lel
+Active	c re9
+Active	c usy
+Active	ca tk
+Active	car a
+Active	ce dz
+Active	ch an
+Active	che b
+Active	cir 0
+Active	cl oo
+Active	clo e
+Active	crea2
+Active	cu sq
+Active	d arf
+Active	d es2
+Active	d j r
+Active	d reg
+Active	da r4
+Active	dav u
+Active	dee h
+Active	di v6
+Active	do nw
+Active	dr ik
+Active	e a a
+Active	e le 
+Active	e mpn
+Active	e ved
+Active	eag 1
+Active	el ip
+Active	ell e
+Active	eri 3
+Active	ex pr
+Active	f arg
+Active	f l 5
+Active	f out
+Active	f u h
+Active	fair4
+Active	fe rt
+Active	firsi
+Active	fo u6
+Active	fr av
+Active	fre j
+Active	ful 8
+Active	g e x
+Active	g olm
+Active	g ro9
+Active	gal y
+Active	genen
+Active	goldb
+Active	gr iz
+Active	grean
+Active	h alc
+Active	h ea 
+Active	h ign
+Active	h opa
+Active	ha iz
+Active	hai m
+Active	hap c
+Active	he r 
+Active	hen p
+Active	hil e
+Inactive	en
+Inactive	k9
+Inactive	pw
+Inactive	vi
